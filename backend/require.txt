@@ -1,0 +1,13 @@
+fastapi
+uvicorn[standard]
+pydantic-settings
+fastapi-cors
+python-dotenv
+
+# --- AI & Crew ---
+crewai
+crewai-tools
+crewai[google-genai]
+litellm
+langchain
+langchain-community
